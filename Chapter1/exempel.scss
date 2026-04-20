@@ -1,0 +1,19 @@
+$couleur-principale: #e74c3c;
+$rayon-bordure: 5px;
+body
+{
+  background-color: blue;
+}
+button 
+{
+  background-color: $couleur-principale;
+  border: none;
+  padding: 10px 20px;
+  color: rgb(255, 0, 0);
+  border-radius: $rayon-bordure;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: darken($couleur-principale, 10%);
+  }
+}
