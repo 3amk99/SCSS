@@ -1,0 +1,190 @@
+html, body 
+{
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+}
+
+
+body 
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#conainer 
+{
+    display: grid;
+    width: 600px;
+    grid-template-rows: auto;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+
+#container_category 
+{
+    background: #0b3d2e; 
+    padding: 10px;
+    display: grid;
+    gap: 10px;
+}
+
+#title_category 
+{
+    background: #000000;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+
+#input_button 
+{
+    display: grid;
+    grid-template-columns: 1fr 120px;
+    gap: 10px;
+}
+
+#cetegory_name 
+{
+    padding: 8px;
+    border: none;
+    border-radius: 6px;
+}
+
+#cetegory_name:focus 
+{
+    outline: none;
+    border: 2px solid #0b3d2e;
+}
+
+#create_category 
+{
+    background: #000000;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+#div_Title_input_title 
+{
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    background: #ffffff;
+    padding: 10px;
+    gap: 10px;
+}
+
+#Title 
+{
+    background: #0b3d2e;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 6px;
+}
+
+#input_title 
+{
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+
+#id_Content_textarea_content 
+{
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    padding: 10px;
+    gap: 10px;
+}
+
+#Content 
+{
+    background: #000000;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 6px;
+}
+
+#textarea_content 
+{
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    resize: vertical;
+}
+
+
+#div_photo_input_photo 
+{
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    padding: 10px;
+    gap: 10px;
+}
+
+#photo 
+{
+    background: #0b3d2e;
+    color: white;
+    padding: 8px;
+    border-radius: 6px;
+    text-align: center;
+    cursor: pointer;
+}
+
+
+#div_select_button-submit 
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 10px;
+    gap: 10px;
+}
+
+#id_categories 
+{
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+#button_Submit 
+{
+    background: #000000;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+#div_show 
+{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+#div_show a 
+{
+    text-decoration: none;
+    color: white;
+    background: #0b3d2e;
+    padding: 8px 15px;
+    border-radius: 6px;
+}

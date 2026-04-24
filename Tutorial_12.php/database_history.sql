@@ -24,3 +24,10 @@ alter table article add column id_category int ;
 alter table article 
 add constraint fk_categories
 foreign key (id_category) references categories(id) on delete cascade ;
+
+create table login
+(
+ id int primary key auto_increment ,
+ mail varchar(255) ,
+ password varchar(255) 
+)
